@@ -1,0 +1,65 @@
+{
+  "seed": 17,
+  "data": {
+    "train": "../datasets/dividefold/records/train.jsonl",
+    "val": "../datasets/dividefold/records/validation.jsonl",
+    "test": "../datasets/dividefold/records/test.jsonl",
+    "components": "../datasets/dividefold/metadata/components.tsv"
+  },
+  "model": {
+    "vocab_size": 32,
+    "hidden_dim": 128,
+    "num_layers": 4,
+    "retrieval_dim": 32,
+    "dropout": 0.1,
+    "fine_hidden": 96,
+    "fine_layers": 3,
+    "state_dim": 8,
+    "local_kernel": 3
+  },
+  "retrieval": {
+    "tables": 4,
+    "probes": 2,
+    "target_bucket_size": 32,
+    "postings_per_query": 8,
+    "keep_per_band": 2,
+    "near_window": 64,
+    "bands": [
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "seed": 17
+  },
+  "routing": {
+    "block_size": 16,
+    "far_threshold": 256,
+    "budget_per_nt": 8.0
+  },
+  "train": {
+    "epochs": 30,
+    "retrieval_warmup_epochs": 3,
+    "learning_rate": 0.0003,
+    "min_learning_rate": 3e-05,
+    "weight_decay": 0.001,
+    "grad_clip": 1.0,
+    "accumulate": 4,
+    "negatives": 16,
+    "temperature": 0.15,
+    "val_every": 1,
+    "checkpoint_every_updates": 200,
+    "retrieval_weight": 1.0,
+    "pair_weight": 1.0,
+    "device": "cuda",
+    "threads": 4
+  },
+  "evaluation": {
+    "far_thresholds": [
+      256,
+      512,
+      1024,
+      2048
+    ]
+  }
+}

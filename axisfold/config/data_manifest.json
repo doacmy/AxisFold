@@ -1,0 +1,18 @@
+{
+  "records": {
+    "train": 57251,
+    "val": 2544,
+    "test": 10174
+  },
+  "sha256": {
+    "train": "cb92d7c95de9b1ab72eb0bf07a0f2ec07d810e40246c7506587358173a9635bc",
+    "val": "2d6791b28126e4dd9f37fb35adb1d2b07093596a96ff9f313b1e356fb04ac4b3",
+    "test": "31fe7dc35ab4978e8d283d570c75e7579f0cf3ed3fe17dd22b3d6cf6b72e6de8",
+    "components": "fab24f99048d067f4f9222cb21437725214e2dc3b24878a0a547c1e13146e892"
+  },
+  "rfam1403": {
+    "path": "datasets/rfam1403/records/test.jsonl",
+    "records": 1403,
+    "sha256": "f3321b4c2fb9200efc96417ec360a6f54db60cce5d0178f8cab8b8c0c03f4240"
+  }
+}

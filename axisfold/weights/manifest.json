@@ -1,0 +1,12 @@
+{
+  "file": "weights/best.pt",
+  "sha256": "52cc915745c3a2808f373bd0ff0ef60d7fdc48c23f5d5b9beb82515faca3d78c",
+  "original_sha256": "2344aa5c2041ab68781ad38e9c2f4887105f1ffe28547e71559bac7001b25fc2",
+  "seed": 17,
+  "epoch": 30,
+  "updates": 429390,
+  "selection": "validation macro_f1",
+  "decode_threshold": 0.0,
+  "validation_macro_f1": 0.7996056935520218,
+  "parameter_count": 855937
+}
